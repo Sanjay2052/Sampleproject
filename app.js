@@ -6,7 +6,7 @@ app.use(express.json());
 // Dummy in-memory data
 let products = [];
 let nextId = 1;
-
+//sihi
 // GET ALL PRODUCTS
 app.get("/api/products", (req, res) => {
     res.json(products);
